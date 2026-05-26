@@ -1,0 +1,6 @@
+{
+  "name": "গল্প শোনাও (Golpo Shonao)",
+  "description": "একটি বন্ধুসুলভ কথা বলা এআই এজেন্ট যা শিশুদের সাথে মজার কথা বলে এবং রূপকথা শোনায়। (A friendly talking AI agent that chats playfully with children and narrates stories.)",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
